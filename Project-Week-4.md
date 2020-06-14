@@ -12,4 +12,17 @@
 
 **05/06/2020, Friday**
 
-1. The weights were trained well and 
+1. The weights were trained well and the lights are being detected with high accuracy. Started working on creating a state variable.
+2. Experimented with the cmd_vel to set different values for Duckiebot's speed based on the label being detected.
+3. I was able to figure out the state variable, and hard-coded for each individual label. Code for one label is below;
+
+if box_class == "Red Light":
+	    cmd_vel = Twist()
+	    cmd_vel.linear.x = 0
+	    cmd_vel.angular.z = 0
+	    self.cmd_vel_pub.publish(cmd_vel)
+	    print(cmd_vel)
+
+**06/06/2020, Saturday**
+
+1. The lights are configured and remotely controllable. The duckiebot is able to correctly identify state of each traffic light. This completes my Credit and distinction criteria of my project.
