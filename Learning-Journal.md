@@ -1,5 +1,3 @@
-**Learning Journal**
-
 **Week 8 - 11th to 17th May**
 
 **11/05/2020, Monday**
