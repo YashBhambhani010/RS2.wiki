@@ -10,7 +10,7 @@
 
 1. I had trained my weights after creating a dataset of a bottle which was submitted for Assignment 4 in the previous week.
 2. Although Assignment 4 was submitted, the weights could not be trained properly as old dataset(Duckiestuff) was overwriting the new dataset that I had created.
-3. Rectified this problem by deleting Duckiestuff; I was then able to detect the bottle that I had trained for and moved on 
+3. Rectified this problem by deleting Duckiestuff; I was then able to detect the bottle that I had trained for. I then moved on to creating the required dataset for my project.
 
 **15/05/2020, Friday**
 
