@@ -27,4 +27,4 @@ self.bounding_boxes = rospy.Subscriber('/darknet_ros/bounding_boxes', BoundingBo
 1. In the project help session, I was directed to acquire lights (LED's) from Brenton and recreate another dataset with them since it was a part of my learning contract. 
 2. I was also advised to implement a state variable to control the duckiebot since setting cmd_vel to zero would be problematic as the duckie would not move again. I had to find a way to call and set duckiebot's speed accordingly.
 3. For the inherent lag issue, Brenton suggested Aditya Makesh to get a Wifi router which Aman and I used as well. The lag came down to 2 seconds which was much better than the existing 5-8 second delay.
-4. I decided to take some time off this project in order to catch up with pending work on m other subjects.
+4. I decided to take some time off this project in order to catch up with pending work on my other subjects.
